@@ -1,0 +1,22 @@
+{
+  "name": "@atomicstrata/router",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Server-side configuration and model discovery for Atomic Router",
+  "repository": { "type": "git", "url": "git+https://github.com/atomicstrata/atomic-router-sdk.git", "directory": "typescript/router" },
+  "type": "module",
+  "exports": {
+    "types": "./index.d.ts",
+    "default": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "effect": "^4.2.2"
+  }
+}

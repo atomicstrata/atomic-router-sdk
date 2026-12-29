@@ -1,0 +1,27 @@
+{
+  "name": "@atomicstrata/ai-sdk",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Atomic Router provider for the Vercel AI SDK",
+  "repository": { "type": "git", "url": "git+https://github.com/atomicstrata/atomic-router-sdk.git", "directory": "typescript/ai-sdk" },
+  "type": "module",
+  "exports": {
+    "types": "./index.d.ts",
+    "default": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "@atomicstrata/router": "0.1.0",
+    "@types/json-schema": "7.0.15",
+    "effect": "^4.2.2"
+  },
+  "peerDependencies": {
+    "@ai-sdk/openai-compatible": "^2.0.94 || ^3.0.112"
+  }
+}

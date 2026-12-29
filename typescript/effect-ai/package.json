@@ -1,0 +1,26 @@
+{
+  "name": "@atomicstrata/effect-ai",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Atomic Router language and embedding model layers for Effect AI",
+  "repository": { "type": "git", "url": "git+https://github.com/atomicstrata/atomic-router-sdk.git", "directory": "typescript/effect-ai" },
+  "type": "module",
+  "exports": {
+    "types": "./index.d.ts",
+    "default": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "@atomicstrata/router": "0.1.0"
+  },
+  "peerDependencies": {
+    "@effect/ai-openai-compat": "^4.2.2",
+    "effect": "^4.2.2"
+  }
+}
